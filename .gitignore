@@ -1,0 +1,11 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.env.*
+node_modules/
+raw.json
+cleaned.json
+大作业二：豆瓣系统开发.pdf
+新豆瓣系统设计方案.md
