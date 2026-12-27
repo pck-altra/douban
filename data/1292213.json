@@ -1,0 +1,48 @@
+{
+  "source_subject_id": "1292213",
+  "title": "大话西游之大圣娶亲 西遊記大結局之仙履奇緣",
+  "synopsis": "至尊宝（周星驰 饰）被月光宝盒带回到五百年前，遇见紫霞仙子（朱茵 饰），被对方打上烙印成为对方的人，并发觉自己已变成孙悟空。 紫霞与青霞（朱茵 饰）本是如来佛祖座前日月神灯的灯芯（白天是紫霞，晚上是青霞），二人虽然同一肉身却仇恨颇深，因此紫霞立下誓言，谁能拔出她手中的紫青宝剑，谁就是她的意中人。紫青宝剑被至尊宝于不经意间拔出，紫霞决定以身相许，却遭一心记挂白晶晶（莫文蔚 饰）的至尊宝拒绝。后牛魔王救下迷失在沙漠中的紫霞，并逼紫霞与他成婚，关键时刻，至尊宝现身。",
+  "release_year": 1995,
+  "source_score_10": "9.2",
+  "directors": [
+    {
+      "source_person_id": null,
+      "name": "刘镇伟"
+    }
+  ],
+  "tags": [
+    "喜剧",
+    "动作",
+    "爱情",
+    "奇幻",
+    "冒险"
+  ],
+  "reviews": [
+    {
+      "source_review_id": "2203194",
+      "username": "sample:03baef1b927339901258b16beb12d1812b9191cec9cdc73f3e97ea0c8d8dbc10",
+      "body": "一切的闹闹哄哄，只是他在水帘洞躲避风沙那晚做的一个梦。",
+      "stars": 5,
+      "created_at": "2006-04-01T14:18:25+08:00"
+    },
+    {
+      "source_review_id": "275176914",
+      "username": "sample:02e8ea0061a7243a0edd813354fd590ea80227fbfdd5763512c583bd7bbd18a4",
+      "body": "一遍烂，两遍笑，三遍哭",
+      "stars": 5,
+      "created_at": "2010-07-26T18:41:26+08:00"
+    },
+    {
+      "source_review_id": "10521949",
+      "username": "sample:7065f96440b35fe964d1a57501fb0fab20eb326727c6da3be94e88225bd57947",
+      "body": "为什么越看越觉得悲伤",
+      "stars": 5,
+      "created_at": "2007-02-13T12:55:20+08:00"
+    }
+  ],
+  "fetched_at": "2026-12-27T12:33:42.945150+00:00",
+  "source_url": "https://raw.githubusercontent.com/iphysresearch/TOP250movie_douban/0c6734620ce3d06cddd46de5d48ffb7f79fb62ae/douban_movie/data/movie_item.json",
+  "comments_source_url": "https://raw.githubusercontent.com/iphysresearch/TOP250movie_douban/0c6734620ce3d06cddd46de5d48ffb7f79fb62ae/douban_movie/data/movie_comment20.json",
+  "archive_fetched_at": "2026-12-11T07:00:16.846733+00:00",
+  "score_source_url": "https://movie.douban.com/top250"
+}

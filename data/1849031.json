@@ -1,0 +1,44 @@
+{
+  "source_subject_id": "1849031",
+  "title": "当幸福来敲门 The Pursuit of Happyness",
+  "synopsis": "克里斯•加纳（威尔·史密斯 Will Smith 饰）用尽全部积蓄买下了高科技治疗仪，到处向医院推销，可是价格高昂，接受的人不多。就算他多努力都无法提供一个良好的生活环境给妻儿，妻子（桑迪·牛顿 Thandie Newton 饰）最终选择离开家。从此他带着儿子克里斯托夫（贾登·史密斯 Jaden Smith 饰）相依为命。克里斯好不容易争取回来一个股票投资公司实习的机会，就算没有报酬，成功机会只有百分之五，他仍努力奋斗，儿子是他的力量。他看尽白眼，与儿子躲在地铁站里的公共厕所里，住在教堂的收容所里…… 他坚信，幸福明天就会来临。",
+  "release_year": 2006,
+  "source_score_10": "8.9",
+  "directors": [
+    {
+      "source_person_id": null,
+      "name": "加布里埃莱·穆奇诺"
+    }
+  ],
+  "tags": [
+    "剧情",
+    "家庭",
+    "传记"
+  ],
+  "reviews": [
+    {
+      "source_review_id": "29655209",
+      "username": "sample:627e041f0d0ebc773e1ac36670416380d94f2a8e63074d618669cb1b80201b18",
+      "body": "不太喜欢里面说的有钱了代表幸福了，它的穷困与之后富有，只能说是不用为了钱奔波而已",
+      "stars": 3,
+      "created_at": "2008-01-25T08:48:30+08:00"
+    },
+    {
+      "source_review_id": "128570338",
+      "username": "sample:94ca6d6101cfac35127d9a6da449212e38af30656ed47d0efa851066ce720b39",
+      "body": "不是幸福来敲门，而是死皮赖脸敲幸福家的门，直到幸福来开门",
+      "stars": null,
+      "created_at": "2009-06-09T01:25:45+08:00"
+    },
+    {
+      "source_review_id": "27278781",
+      "username": "sample:b0a8c080ef6fafad0bc501ea5d7aefd04b89c23d50d72932f9b9feda681475a3",
+      "body": "我一直记得，有人对我说：当你迈过这个坎之后，你会发现，还会有什么不可以面对的困难。",
+      "stars": 4,
+      "created_at": "2008-02-12T19:07:33+08:00"
+    }
+  ],
+  "fetched_at": "2026-12-11T07:00:16.846733+00:00",
+  "source_url": "https://raw.githubusercontent.com/iphysresearch/TOP250movie_douban/0c6734620ce3d06cddd46de5d48ffb7f79fb62ae/douban_movie/data/movie_item.json",
+  "comments_source_url": "https://raw.githubusercontent.com/iphysresearch/TOP250movie_douban/0c6734620ce3d06cddd46de5d48ffb7f79fb62ae/douban_movie/data/movie_comment20.json"
+}

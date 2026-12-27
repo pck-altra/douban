@@ -1,0 +1,45 @@
+{
+  "source_subject_id": "1291841",
+  "title": "教父 The Godfather",
+  "synopsis": "40年代的美国，“教父”维托·唐·柯里昂（马龙·白兰度 饰）是黑手党柯里昂家族的首领，带领家族从事非法的勾当，但同时他也是许多弱小平民的保护神，深得人们爱戴。 因为拒绝了毒枭索洛索的毒品交易要求，柯里昂家族和纽约其他几个黑手党家族的矛盾激化。圣诞前夕，索洛索劫持了“教 父”的参谋汤姆，并派人暗杀“教父”；因为内奸的出卖，“教父”的大儿子逊尼被仇家杀害；小儿子麦克（阿尔·帕西诺 饰）也被卷了进来，失去爱妻。黑手党家族之间的矛盾越来越白热化。 年老的“教父”面对丧子之痛怎样统领全局？黑手党之间的仇杀如何落幕？谁是家族的内奸？谁又能够成为新一代的“教父”？ 血雨腥风和温情脉脉，在这部里程碑式的黑帮史诗巨片里真实上演。",
+  "release_year": 1972,
+  "source_score_10": "9.3",
+  "directors": [
+    {
+      "source_person_id": null,
+      "name": "弗朗西斯·福特·科波拉"
+    }
+  ],
+  "tags": [
+    "剧情",
+    "犯罪"
+  ],
+  "reviews": [
+    {
+      "source_review_id": "225019353",
+      "username": "sample:0e2da9d5d85476b6a93e1cda3247112b29e16b36d9feef488d04b498c632228c",
+      "body": "to所有男生：别想太多。你们都不是马龙白兰度，不是阿尔帕西诺。",
+      "stars": 5,
+      "created_at": "2010-03-05T18:20:42+08:00"
+    },
+    {
+      "source_review_id": "277361",
+      "username": "sample:c59d4aff30b0cba314b35c62e1704eee1bd05941aa576efdb965220b072f8864",
+      "body": "男人。 千万不要记恨你的对手，这样会让你失去理智。",
+      "stars": 5,
+      "created_at": "2005-09-12T20:08:33+08:00"
+    },
+    {
+      "source_review_id": "34201291",
+      "username": "sample:500fc1c40b6983e93bbd29cce5bd1e3358bedea011117549dd7ecf7f3ae59699",
+      "body": "只能说，我欣赏不了",
+      "stars": 3,
+      "created_at": "2008-03-18T13:57:02+08:00"
+    }
+  ],
+  "fetched_at": "2026-12-27T12:33:42.945150+00:00",
+  "source_url": "https://raw.githubusercontent.com/iphysresearch/TOP250movie_douban/0c6734620ce3d06cddd46de5d48ffb7f79fb62ae/douban_movie/data/movie_item.json",
+  "comments_source_url": "https://raw.githubusercontent.com/iphysresearch/TOP250movie_douban/0c6734620ce3d06cddd46de5d48ffb7f79fb62ae/douban_movie/data/movie_comment20.json",
+  "archive_fetched_at": "2026-12-11T07:00:16.846733+00:00",
+  "score_source_url": "https://movie.douban.com/top250"
+}

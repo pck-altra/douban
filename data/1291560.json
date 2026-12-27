@@ -1,0 +1,45 @@
+{
+  "source_subject_id": "1291560",
+  "title": "龙猫 となりのトトロ",
+  "synopsis": "小月的母亲生病住院了，父亲带着她与四岁的妹妹小梅到乡间的居住。她们对那里的环境都感到十分新奇，也发现了很多有趣的事情。她们遇到了很多小精灵，她们来到属于她们的环境中，看到了她们世界中很多的奇怪事物，更与一只大大胖胖的龙猫成为了朋友。龙猫与小精灵们利用他们的神奇力量，为小月与妹妹带来了很多神奇的景观，令她们大开眼界。 妹妹小梅常常挂念生病中的母亲，嚷着要姐姐带着她去看母亲，但小月拒绝了。小梅竟然自己前往，不料途中迷路了，小月只好寻找她的龙猫及小精灵朋友们帮助。",
+  "release_year": 1988,
+  "source_score_10": "9.1",
+  "directors": [
+    {
+      "source_person_id": null,
+      "name": "宫崎骏"
+    }
+  ],
+  "tags": [
+    "动画",
+    "家庭",
+    "儿童",
+    "奇幻"
+  ],
+  "reviews": [
+    {
+      "source_review_id": "988844",
+      "username": "sample:12e2e72cba9a982eb47491776be7d2897c535da164ada1d9bcda81bdb6a0809c",
+      "body": "那音乐壮丽的响起的时候，觉得心里被一种温暖充满，然后实在控制不住眼泪了，不是因为伤心，而是因为，它给人的感觉，实在美好到无法表达了．",
+      "stars": 5,
+      "created_at": "2006-01-03T17:44:39+08:00"
+    },
+    {
+      "source_review_id": "10383947",
+      "username": "sample:2770ec6ce22b3d1bf7f68852f32d7a860d5ffaa249a166c157f82a8ba7f705c7",
+      "body": "龙猫，好烂漫的幻想。 消失的乡下风景、慈祥的爷爷奶奶、嬉笑追逐的儿时玩伴，是童年最纯真美好的回忆。",
+      "stars": 5,
+      "created_at": "2007-02-10T09:19:52+08:00"
+    },
+    {
+      "source_review_id": "342926056",
+      "username": "sample:583b3fa37418547f55eed8882d5363f120aa5f703b8919551c8df9ea1933e9f6",
+      "body": "原来龙猫的戏份这么少啊。",
+      "stars": 4,
+      "created_at": "2011-01-20T22:48:17+08:00"
+    }
+  ],
+  "fetched_at": "2026-12-11T07:00:16.846733+00:00",
+  "source_url": "https://raw.githubusercontent.com/iphysresearch/TOP250movie_douban/0c6734620ce3d06cddd46de5d48ffb7f79fb62ae/douban_movie/data/movie_item.json",
+  "comments_source_url": "https://raw.githubusercontent.com/iphysresearch/TOP250movie_douban/0c6734620ce3d06cddd46de5d48ffb7f79fb62ae/douban_movie/data/movie_comment20.json"
+}

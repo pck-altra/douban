@@ -1,0 +1,44 @@
+{
+  "source_subject_id": "3011091",
+  "title": "忠犬八公的故事 Hachi: A Dog's Tale",
+  "synopsis": "八公（Forest 饰）是一条谜一样的犬，因为没有人知道它从哪里来。教授帕克（理查·基尔 Richard Gere 饰）在小镇的火车站拣到一只走失的小狗，冥冥中似乎注定小狗和帕克教授有着某种缘分，帕克一抱起这只小狗就再也放不下来，最终，帕克对小狗八公的疼爱感化了起初极力反对养狗的妻子卡特（琼·艾伦 Joan Allen 饰）。八公在帕克的呵护下慢慢长大，帕克上班时八公会一直把他送到车站，下班时八公也会早早便爬在车站等候，八公的忠诚让小镇的人家对它更加疼爱。有一天，八公在帕克要上班时表现异常，居然玩起了以往从来不会的捡球游戏，八公的表现让帕克非常满意，可是就是在那天，帕克因病去世。帕克的妻子、女儿安迪（萨拉·罗默尔 Sarah Roemer 饰）及女婿迈克尔（罗比·萨布莱特 Robbie Sublett 饰）怀着无比沉痛的心情埋葬了帕克，可是不明就里的八公却依然每天傍晚五点准时守候在小站的门前，等待着主人归来…… 本片根据上个世纪30年代发生在日本的真实故事改编，1987年在日本拍成电影后创造了40亿日元的票房。",
+  "release_year": 2009,
+  "source_score_10": "9.4",
+  "directors": [
+    {
+      "source_person_id": null,
+      "name": "拉斯·霍尔斯道姆"
+    }
+  ],
+  "tags": [
+    "剧情"
+  ],
+  "reviews": [
+    {
+      "source_review_id": "213714549",
+      "username": "sample:a5c299e2fdd21869360a5e52cb764eafc7b94bd0eed0a2080c427684024242e0",
+      "body": "被狗狗的一往情深击倒，和老公两个哭得稀里哗啦。今天抱着家里的狗亲了一天。",
+      "stars": 4,
+      "created_at": "2010-02-06T19:55:52+08:00"
+    },
+    {
+      "source_review_id": "217217964",
+      "username": "sample:af28952959afc5d3ddedfc1d05cdec3a33b88f20536a31d289d7f965428a9302",
+      "body": "Hachi就是爱一个人过一生了。",
+      "stars": 5,
+      "created_at": "2010-02-14T23:07:02+08:00"
+    },
+    {
+      "source_review_id": "213717743",
+      "username": "sample:33336956f1d53002041a817b6973585181702884ba1962d83f5a8bffca93f758",
+      "body": "这真是漫长的一生啊，八公。",
+      "stars": 5,
+      "created_at": "2010-02-06T20:02:14+08:00"
+    }
+  ],
+  "fetched_at": "2026-12-27T12:33:42.945150+00:00",
+  "source_url": "https://raw.githubusercontent.com/iphysresearch/TOP250movie_douban/0c6734620ce3d06cddd46de5d48ffb7f79fb62ae/douban_movie/data/movie_item.json",
+  "comments_source_url": "https://raw.githubusercontent.com/iphysresearch/TOP250movie_douban/0c6734620ce3d06cddd46de5d48ffb7f79fb62ae/douban_movie/data/movie_comment20.json",
+  "archive_fetched_at": "2026-12-11T07:00:16.846733+00:00",
+  "score_source_url": "https://movie.douban.com/top250"
+}

@@ -1,0 +1,49 @@
+{
+  "source_subject_id": "6786002",
+  "title": "触不可及 Intouchables",
+  "synopsis": "因为一次跳伞事故，白人富翁菲利普Philippe（弗朗索瓦·克鲁塞 François Cluzet 饰）瘫痪在床，欲招聘一名全职陪护。由于薪酬高，应聘者云集，个个舌灿莲花，却无法打动他的心。直到黑人德希斯Driss（奥玛·赛 Omar Sy 饰）的出现才让他作出决定。德希斯刚从监狱出来，背负家庭重担，一心只想寻张辞退信以申领救济金，而且他明显对女助理的兴趣要远大于这份工作。但是菲利普还是一眼相中了这个小伙子。于是，德希斯开始了一个月的试用期。虽然舒适的豪宅环境让他倍感虚荣，但是他仍面临很多挑战：不仅要为菲利普作身体复健，还得给他洗浴、灌肠、拆信、穿丝袜等。起初，两人的思维方式与价值观大相径庭，但是，随着了解的不断深入，他们成为了朋友…… 本片取材于真实事件，获2011年东京电影节最佳影片金麒麟奖，弗朗索瓦·克鲁塞与奥玛·赛分享影帝桂冠。",
+  "release_year": 2011,
+  "source_score_10": "9.3",
+  "directors": [
+    {
+      "source_person_id": null,
+      "name": "奥利维埃·纳卡什"
+    },
+    {
+      "source_person_id": null,
+      "name": "埃里克·托莱达诺"
+    }
+  ],
+  "tags": [
+    "剧情",
+    "喜剧"
+  ],
+  "reviews": [
+    {
+      "source_review_id": "497258464",
+      "username": "sample:5be519430cfb0e8f541b1b097d2615f70050ebb3838bd657f9a20e8e6a0a6222",
+      "body": "又一次被豆瓣评分严重欺骗了。。。你们是如何被感动的，我深表好奇",
+      "stars": 3,
+      "created_at": "2012-02-18T00:34:47+08:00"
+    },
+    {
+      "source_review_id": "497124100",
+      "username": "sample:0f0d963ca2dd0a74a12f4364a2c975e6c092cad28a4cbc070499f9e6440128c5",
+      "body": "感动个屌",
+      "stars": 2,
+      "created_at": "2012-02-17T20:09:01+08:00"
+    },
+    {
+      "source_review_id": "464398042",
+      "username": "sample:452c5438aabbfc674ef28b7d077ad1960708f68e015b364b8015dc63c736e144",
+      "body": "毫不基情的友情片！",
+      "stars": 4,
+      "created_at": "2012-02-15T09:32:14+08:00"
+    }
+  ],
+  "fetched_at": "2026-12-27T12:33:42.945150+00:00",
+  "source_url": "https://raw.githubusercontent.com/iphysresearch/TOP250movie_douban/0c6734620ce3d06cddd46de5d48ffb7f79fb62ae/douban_movie/data/movie_item.json",
+  "comments_source_url": "https://raw.githubusercontent.com/iphysresearch/TOP250movie_douban/0c6734620ce3d06cddd46de5d48ffb7f79fb62ae/douban_movie/data/movie_comment20.json",
+  "archive_fetched_at": "2026-12-11T07:00:16.846733+00:00",
+  "score_source_url": "https://movie.douban.com/top250"
+}

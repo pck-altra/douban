@@ -1,0 +1,42 @@
+{
+  "source_subject_id": "1292218",
+  "title": "中央车站 Central do Brasil",
+  "synopsis": "里约热内卢的中央车站，朵拉（费尔南达-蒙特内格罗Fernanda Montenegro饰）在这里帮人写信。但她会把看不顺眼的信统统撕掉不寄，甚至公开读信里的内容取乐。朵拉生活拮据，年纪不小却还未嫁，或许在她内心，人与人之间的真情根本就不值得信赖。 小男孩约书亚（文尼西斯•狄•奥利维拉Vinícius de Oliveira 饰）的出现令她开始了一段重新认识人生的旅程——约书亚很想见到远方素未谋面的父亲，不断写信给他。男孩母亲意外的车祸让朵拉决定陪伴约书亚前往东北部寻找父亲。在约书亚眼中，即使父亲很陌生，却总是骄傲地谈起父亲。而朵拉，也同样有着一段和父亲的痛苦往事。在约书亚寻父的过程中，朵拉因为往事而冰冻的内心慢慢回暖。",
+  "release_year": 1998,
+  "source_score_10": "8.7",
+  "directors": [
+    {
+      "source_person_id": null,
+      "name": "沃尔特·塞勒斯"
+    }
+  ],
+  "tags": [
+    "剧情"
+  ],
+  "reviews": [
+    {
+      "source_review_id": "48883606",
+      "username": "sample:500fc1c40b6983e93bbd29cce5bd1e3358bedea011117549dd7ecf7f3ae59699",
+      "body": "怪只怪我是先看的《菊次郎的夏天》~~",
+      "stars": 3,
+      "created_at": "2008-07-13T12:09:55+08:00"
+    },
+    {
+      "source_review_id": "148991193",
+      "username": "sample:f35ed8bd1dd791beab47665b5622032adbf0d04eddb64d2ed46649823ff92f98",
+      "body": "如果有一天，等你开上了卡车，你要记住，我是第一个让你紧握方向盘的人。",
+      "stars": 4,
+      "created_at": "2009-11-15T00:37:37+08:00"
+    },
+    {
+      "source_review_id": "373877",
+      "username": "sample:4ff17bc8ee5f240c792b8a41bfa2c58af726d83b925cf696af0c811627714c85",
+      "body": "一个不太好的人做好事，心里的挣扎反而更感人。。。",
+      "stars": 4,
+      "created_at": "2005-10-07T14:19:45+08:00"
+    }
+  ],
+  "fetched_at": "2026-12-11T07:00:16.846733+00:00",
+  "source_url": "https://raw.githubusercontent.com/iphysresearch/TOP250movie_douban/0c6734620ce3d06cddd46de5d48ffb7f79fb62ae/douban_movie/data/movie_item.json",
+  "comments_source_url": "https://raw.githubusercontent.com/iphysresearch/TOP250movie_douban/0c6734620ce3d06cddd46de5d48ffb7f79fb62ae/douban_movie/data/movie_comment20.json"
+}

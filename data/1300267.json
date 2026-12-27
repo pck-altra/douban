@@ -1,0 +1,53 @@
+{
+  "source_subject_id": "1300267",
+  "title": "乱世佳人 Gone with the Wind",
+  "synopsis": "美国南北战争前夕，南方农场塔拉庄园的千金斯嘉丽（费雯·丽 Vivien Leigh 饰）爱上了另一个农场主的儿子艾希礼（莱斯利·霍华德 Leslie Howard 饰），遭到了拒绝，为了报复，她嫁给了自己不爱的男人，艾希礼妻子梅兰（奥利维娅·德哈维兰 Olivia de Havilland 饰）的弟弟查尔斯。 战争期间，斯嘉丽成为寡妇，失去母亲，挑起生活的重担， 不再是当初的千金小姐；战争结束后，她又两度为人妻，嫁给了爱她多年的投机商人瑞德（克拉克·盖博 Clark Gable 饰）。 然而，纵使经历了生活的艰苦，斯嘉丽对艾希礼的感情仍然没有改变。艾希礼妻子梅兰的去世，给了斯嘉丽一个机会，一边是深爱自己的丈夫瑞德，一边是心心念念多年的艾希礼？斯嘉丽会给自己怎样一个不一样的明天？",
+  "release_year": 1939,
+  "source_score_10": "9.2",
+  "directors": [
+    {
+      "source_person_id": null,
+      "name": "维克多·弗莱明"
+    },
+    {
+      "source_person_id": null,
+      "name": "乔治·库克"
+    },
+    {
+      "source_person_id": null,
+      "name": "山姆·伍德"
+    }
+  ],
+  "tags": [
+    "剧情",
+    "爱情",
+    "历史",
+    "战争"
+  ],
+  "reviews": [
+    {
+      "source_review_id": "28982475",
+      "username": "sample:2f8353db04183e518397cd35c365cac6745e682630de12e3de697b1c048ab0b8",
+      "body": "请上帝保佑那个真正爱你的人吧，你把他的心都揉碎了。",
+      "stars": 5,
+      "created_at": "2008-01-17T07:36:57+08:00"
+    },
+    {
+      "source_review_id": "63623139",
+      "username": "sample:d7ace30f3a9a7c17d823d39a447e17e612ce1e2bb34d182780c7c0c50e413306",
+      "body": "也许每个女孩子心中都有一个艾希礼，只有经过时光才发现真爱原来是班瑞德。",
+      "stars": 4,
+      "created_at": "2008-10-06T09:38:02+08:00"
+    },
+    {
+      "source_review_id": "72229006",
+      "username": "sample:777ec88d9125f52d252cd2ed56895e43053baad5a157ac0da152100cd4530701",
+      "body": "整整4、5个小时啊，看到我中途昏死了过去。郝思嘉最后的那句“tomorrow is another day”鼓励了多少脑残志坚的女性呀！（包括我在内）",
+      "stars": 4,
+      "created_at": "2008-11-13T15:07:59+08:00"
+    }
+  ],
+  "fetched_at": "2026-12-11T07:00:16.846733+00:00",
+  "source_url": "https://raw.githubusercontent.com/iphysresearch/TOP250movie_douban/0c6734620ce3d06cddd46de5d48ffb7f79fb62ae/douban_movie/data/movie_item.json",
+  "comments_source_url": "https://raw.githubusercontent.com/iphysresearch/TOP250movie_douban/0c6734620ce3d06cddd46de5d48ffb7f79fb62ae/douban_movie/data/movie_comment20.json"
+}

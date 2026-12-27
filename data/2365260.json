@@ -1,0 +1,45 @@
+{
+  "source_subject_id": "2365260",
+  "title": "爱在暹罗 รักแห่งสยาม",
+  "synopsis": "Mew（Witwisit Hirunwongkul饰）和Tong（Mario Maurer饰）是一对小伙伴，一场悲剧却使二人不得不分开：Tong的姐姐阿红在一次野外旅行中不幸失踪，Tong的父母迅速决定离开这个伤心地。 几年后，长大了的两人在曼谷广场意外重逢，此时，Mew是August乐团的创作加主唱，相依为命的嬷嬷去世后，他独自一人寂寞地生活。Tong的家庭也难现欢乐，爸爸因为过度思念死去的女儿，整日借酒浇愁。重逢后，时间就像是逆流回童年，两人重拾以往的亲密无间，还是无话不谈的朋友。 渐渐的，一种新的情愫开始在两人心中滋生，派对上，Mew唱出他写的第一首情歌——为Tong而写的情歌，二人情不自禁亲吻了，不料这一幕却被Tong的妈妈尽收眼底……Tong和Mew的交往开始受到阻挠，二人陷入痛苦之中，亦因此得以重新审视这份感情。",
+  "release_year": 2007,
+  "source_score_10": "8.3",
+  "directors": [
+    {
+      "source_person_id": null,
+      "name": "楚克‧萨克瑞科"
+    }
+  ],
+  "tags": [
+    "剧情",
+    "爱情",
+    "同性",
+    "家庭"
+  ],
+  "reviews": [
+    {
+      "source_review_id": "34226708",
+      "username": "sample:af28952959afc5d3ddedfc1d05cdec3a33b88f20536a31d289d7f965428a9302",
+      "body": "我们不能在一起了，但这并不代表我不爱你 。",
+      "stars": 5,
+      "created_at": "2008-03-18T18:58:38+08:00"
+    },
+    {
+      "source_review_id": "47227767",
+      "username": "sample:583b3fa37418547f55eed8882d5363f120aa5f703b8919551c8df9ea1933e9f6",
+      "body": "我不能和你在一起了，但不代表我不爱你。",
+      "stars": 5,
+      "created_at": "2008-06-30T21:46:18+08:00"
+    },
+    {
+      "source_review_id": "39174583",
+      "username": "sample:6860d3940d4e693225e4b48ddeca9a90d81fba7c7d92a2d3433955587f013fa9",
+      "body": "好看在哪里了？竟然这么多人喜欢，奇怪。",
+      "stars": 2,
+      "created_at": "2008-05-02T15:53:09+08:00"
+    }
+  ],
+  "fetched_at": "2026-12-11T07:00:16.846733+00:00",
+  "source_url": "https://raw.githubusercontent.com/iphysresearch/TOP250movie_douban/0c6734620ce3d06cddd46de5d48ffb7f79fb62ae/douban_movie/data/movie_item.json",
+  "comments_source_url": "https://raw.githubusercontent.com/iphysresearch/TOP250movie_douban/0c6734620ce3d06cddd46de5d48ffb7f79fb62ae/douban_movie/data/movie_comment20.json"
+}

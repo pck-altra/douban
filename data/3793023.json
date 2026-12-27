@@ -1,0 +1,47 @@
+{
+  "source_subject_id": "3793023",
+  "title": "三傻大闹宝莱坞 3 Idiots",
+  "synopsis": "本片根据印度畅销书作家奇坦·巴哈特（Chetan Bhagat）的处女作小说《五点人》（Five Point Someone）改编而成。法兰（马德哈万 R Madhavan 饰）、拉杜（沙曼·乔希 Sharman Joshi 饰）与兰乔（阿米尔·汗 Aamir Khan 饰）是皇家工程学院的学生，三人共居一室，结为好友。在以严格著称的学院里，兰乔是个非常与众不同的学生，他不死记硬背，甚至还公然顶撞校长“病毒”（波曼·伊拉尼 Boman Irani 饰），质疑他的教学方法。他不仅鼓动法兰与拉杜去勇敢追寻理想，还劝说校长的二女儿碧雅（卡琳娜·卡普 Kareena Kapoor 饰）离开满眼铜臭的未婚夫。兰乔的特立独行引起了模范学生“消音器”（奥米·维嘉 Omi Vaidya 饰）的不满，他约定十年后再与兰乔一决高下，看哪种生活方式更能取得成功。 本片获孟买电影博览奖最佳影片、最佳导演、最佳配角（波曼·伊拉尼）、最佳剧本等六项大奖，并获国际印度电影协会最佳影片、最佳导演、最佳剧情、最佳摄影等十六项大奖。",
+  "release_year": 2009,
+  "source_score_10": "9.2",
+  "directors": [
+    {
+      "source_person_id": null,
+      "name": "拉吉库马尔·希拉尼"
+    }
+  ],
+  "tags": [
+    "剧情",
+    "喜剧",
+    "爱情",
+    "歌舞"
+  ],
+  "reviews": [
+    {
+      "source_review_id": "277864181",
+      "username": "sample:96585034679e865c1bf7834e03f225852b85c4cbb829b18f33e08f22f326e871",
+      "body": "可以打6星吗！",
+      "stars": 5,
+      "created_at": "2010-08-03T11:46:32+08:00"
+    },
+    {
+      "source_review_id": "279027351",
+      "username": "sample:e355458a25cdcf9c09dc996a07bb1228ddd9c1f629f219427dcdacba6eca96bf",
+      "body": "看了这部电影是我2010年最幸运的一件事 力荐！",
+      "stars": 5,
+      "created_at": "2010-08-07T00:00:41+08:00"
+    },
+    {
+      "source_review_id": "280590681",
+      "username": "sample:8a7d2d55db63bc80b22fb05233031f0a1634fa99344d4efa102b619808cd683e",
+      "body": "太给力了，有史以来最励志的电影。",
+      "stars": 5,
+      "created_at": "2010-08-10T10:21:57+08:00"
+    }
+  ],
+  "fetched_at": "2026-12-27T12:33:42.945150+00:00",
+  "source_url": "https://raw.githubusercontent.com/iphysresearch/TOP250movie_douban/0c6734620ce3d06cddd46de5d48ffb7f79fb62ae/douban_movie/data/movie_item.json",
+  "comments_source_url": "https://raw.githubusercontent.com/iphysresearch/TOP250movie_douban/0c6734620ce3d06cddd46de5d48ffb7f79fb62ae/douban_movie/data/movie_comment20.json",
+  "archive_fetched_at": "2026-12-11T07:00:16.846733+00:00",
+  "score_source_url": "https://movie.douban.com/top250"
+}

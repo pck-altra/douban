@@ -1,0 +1,45 @@
+{
+  "source_subject_id": "1292064",
+  "title": "楚门的世界 The Truman Show",
+  "synopsis": "楚门（金•凯瑞 Jim Carrey 饰）是一个平凡得不能再平凡的人，除了一些有些稀奇的经历之外——初恋女友突然失踪、溺水身亡的父亲忽然似乎又出现在眼前，他和绝大多数30多岁的美国男人绝无异样。这令他倍感失落。他也曾试过离开自己生活了多年的地方，但总因种种理由而不能成行。 直到有一天，他忽然发觉自己似乎一直在被人跟踪，无论他走到哪里，干什么事情。这种感觉愈来愈强烈。楚门决定不惜一切代价逃离这个他生活了30多年的地方，去寻找他的初恋女友。 但他却发现自己怎样也逃不出去。真相其实很残忍。",
+  "release_year": 1998,
+  "source_score_10": "9.4",
+  "directors": [
+    {
+      "source_person_id": null,
+      "name": "彼得·威尔"
+    }
+  ],
+  "tags": [
+    "剧情",
+    "科幻"
+  ],
+  "reviews": [
+    {
+      "source_review_id": "141906",
+      "username": "sample:cfa3c93cbb37f57a6a828557902694c799dd062615e50a1355b0c072f48bb65a",
+      "body": "“如果再也不能见到你，祝你早安，午安，晚安。”",
+      "stars": 5,
+      "created_at": "2005-12-28T01:22:04+08:00"
+    },
+    {
+      "source_review_id": "233029267",
+      "username": "sample:776721cb6742ab13229df44d4c0ba0ddc09c312c53e09c01028c6931b245fb28",
+      "body": "他用别人的相片拼凑出她的样子， 在这个虚假的，冷漠无情的世界里只有这份思念是唯一的真实",
+      "stars": 5,
+      "created_at": "2010-03-25T14:01:04+08:00"
+    },
+    {
+      "source_review_id": "129558967",
+      "username": "sample:60bd27db2cabfb5fc8c5accbc091b032e0df8a5687fde311b26450587eceb22c",
+      "body": "口语课看的片子 给几个J8屁话多无知又无趣的男人女人毁了。 最后看得哭了 特别是摸到墙的那一刻。而J8傻逼女人竟然笑了 我哭的更伤心了。",
+      "stars": 4,
+      "created_at": "2009-06-12T15:09:35+08:00"
+    }
+  ],
+  "fetched_at": "2026-12-27T12:33:42.945150+00:00",
+  "source_url": "https://raw.githubusercontent.com/iphysresearch/TOP250movie_douban/0c6734620ce3d06cddd46de5d48ffb7f79fb62ae/douban_movie/data/movie_item.json",
+  "comments_source_url": "https://raw.githubusercontent.com/iphysresearch/TOP250movie_douban/0c6734620ce3d06cddd46de5d48ffb7f79fb62ae/douban_movie/data/movie_comment20.json",
+  "archive_fetched_at": "2026-12-11T07:00:16.846733+00:00",
+  "score_source_url": "https://movie.douban.com/top250"
+}
